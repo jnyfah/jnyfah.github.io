@@ -60,7 +60,7 @@
     "@storybook/addon-onboarding": "8.6.17",
     "@storybook/blocks": "8.6.17",
     "@storybook/cli": "8.6.17",
-    "@storybook/nextjs": "8.6.17",
+    "@storybook/nextjs": "11.0.2",
     "@storybook/react": "8.6.17",
     "@storybook/test": "8.6.17",
     "autoprefixer": "^10.4.20",
